@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# Demonstrating Bash special variables
+
+echo "Script Name: $0"
+
+echo "Total Arguments: $#"
+
+echo "All Arguments using \$@: $@"
+
+echo "All Arguments using \$*: $*"
+
+echo "Current Process ID: $$"
+
+# Checking command exit status
+
+ls /home
+
+echo "Exit Status: $?"
+
+# Running a background process
+
+sleep 100 &
+
+echo "Background Process ID: $!"
+
+# Stopping the background process
+kill "$!"
